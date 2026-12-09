@@ -2,6 +2,10 @@
   <img src="assets/banner.svg" alt="Lucas Mazzetti — Economia, dados e computação científica" width="100%" />
 </p>
 
+<p align="center">
+  <strong>🇧🇷 Português</strong> &nbsp; | &nbsp; <a href="https://github.com/LucasMazzetti/LucasMazzetti/blob/main/README.en.md">🇺🇸 English</a>
+</p>
+
 <h1 align="center">Lucas Sanábio Mazzetti Ferreira</h1>
 <p align="center">
   <strong>Ciências Econômicas · UFJF | Econometria · Economia Quantitativa · Ciência de Dados</strong>
