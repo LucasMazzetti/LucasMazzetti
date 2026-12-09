@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="t d">
+<title id="t">Lucas Mazzetti — Economia e computação científica</title><desc id="d">Cabeçalho em azul profundo com uma rede abstrata de conexões, representando teoria, dados e modelos.</desc>
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#88a8bc" stroke-opacity=".12"/></pattern></defs>
+<rect width="960" height="240" rx="12" fill="#101c2d"/>
+<rect x="592" width="368" height="240" fill="url(#grid)"/>
+<path d="M592 0V240" stroke="#5d798b" stroke-opacity=".25"/>
+<rect x="37" y="36" width="3" height="166" rx="1.5" fill="#55bdb0"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+<text x="58" y="55" font-size="15" fill="#9fb9c9" letter-spacing="2.6">ECONOMICS / COMPUTATION</text>
+<text x="56" y="109" font-size="45" font-weight="700" fill="#f1f5fa">Lucas Mazzetti</text>
+<text x="58" y="144" font-size="20" fill="#c4d4df">Economics undergraduate · UFJF</text>
+<text x="58" y="184" font-size="17" fill="#65c8bb">Theory · Data · Models · Research</text>
+<text x="615" y="218" font-size="12" fill="#a0b5c3" letter-spacing="1.7">CONNECTIONS / STRUCTURE</text>
+</g>
+<g stroke="#61b4ab" stroke-width="1.5" fill="none" opacity=".75"><path d="M630 165L674 91L737 145L782 49L833 115L897 59M674 91L735 34L782 49M737 145L833 115L894 177M630 165L737 145L786 193L894 177L897 59M735 34L737 145M782 49L786 193M833 115L897 59"/></g>
+<g fill="#58bdb0" stroke="#101c2d" stroke-width="3"><circle cx="630" cy="165" r="6"/><circle cx="674" cy="91" r="9"/><circle cx="737" cy="145" r="11"/><circle cx="735" cy="34" r="5"/><circle cx="782" cy="49" r="8"/><circle cx="786" cy="193" r="6"/><circle cx="833" cy="115" r="10"/><circle cx="894" cy="177" r="7"/><circle cx="897" cy="59" r="5"/></g>
+<circle cx="737" cy="145" r="5" fill="#dfbc78"/><circle cx="833" cy="115" r="4" fill="#dfbc78"/>
+</svg>

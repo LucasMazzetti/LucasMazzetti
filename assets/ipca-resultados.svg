@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="280" viewBox="0 0 960 280" role="img" aria-labelledby="t d">
+<title id="t">Resultados da Etapa 3 do IMECD</title><desc id="d">Razões RMSE entre 1,009 e 1,087 em 20 comparações. Benchmark igual a 1. Nenhuma diferença estatística detectada pelo critério pré-registrado.</desc>
+<rect width="960" height="280" rx="12" fill="#101c2d"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif" fill="#e4ecf3">
+<text x="35" y="38" font-size="22" font-weight="700">Machine learning × AR-sazonal</text>
+<text x="35" y="66" font-size="15" fill="#a7becd">Razão de RMSE em relação ao benchmark · 20 comparações · Etapa 3</text>
+<line x1="76" y1="158" x2="884" y2="158" stroke="#8299ab"/>
+<g stroke="#8299ab"><path d="M76 152v12M211 152v12M345 152v12M480 152v12M615 152v12M749 152v12M884 152v12"/></g>
+<g font-size="13" fill="#bac9d5" text-anchor="middle"><text x="76" y="183">0,98</text><text x="211" y="183">1,00</text><text x="345" y="183">1,02</text><text x="480" y="183">1,04</text><text x="615" y="183">1,06</text><text x="749" y="183">1,08</text><text x="884" y="183">1,10</text></g>
+<line x1="211" y1="86" x2="211" y2="151" stroke="#d4b36f" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="211" y="100" font-size="14" fill="#d4b36f" text-anchor="middle">Benchmark</text>
+<line x1="271.6" y1="129" x2="796.5" y2="129" stroke="#58bdb0" stroke-width="8" stroke-linecap="round"/>
+<circle cx="271.6" cy="129" r="6" fill="#e1f4ef"/><circle cx="796.5" cy="129" r="6" fill="#e1f4ef"/>
+<g font-size="15" fill="#e1f4ef" text-anchor="middle"><text x="272" y="115">1,009</text><text x="797" y="115">1,087</text></g>
+<text x="35" y="218" font-size="15" fill="#65c8bb" font-weight="600">Sem evidência estatística de diferença pelo critério pré-registrado.</text>
+<text x="35" y="242" font-size="13" fill="#b9cbd7">p-valores ajustados por Holm: 0,289–1,000. Faixa observada, não intervalo de confiança.</text>
+<text x="35" y="264" font-size="12" fill="#a0b5c3">Fonte: LucasMazzetti/imecd, README — resultados da Etapa 3.</text>
+</g></svg>
